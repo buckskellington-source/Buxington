@@ -1,0 +1,7 @@
+{
+  "name": "BUXKELLINGTON VIBRATRON",
+  "description": "A healing sound wave emulation application focused on peace and harmony, featuring Solfeggio frequency tuning, drone synthesis, and a diverse range of ethnic instrument samples.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
